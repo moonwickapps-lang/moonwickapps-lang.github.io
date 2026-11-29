@@ -18,7 +18,7 @@
 <main>
   <p><a href="../">← Moonwick Software</a></p>
   <h1>GhostLock Privacy Policy</h1>
-  <p class="muted">Effective November 17, 2026 · Published by Moonwick Software</p>
+  <p class="muted">Effective November 29, 2026 · Published by Moonwick Software</p>
 
   <p>GhostLock is a Chrome extension that locks browser tabs behind a PIN. Everything it does happens on your computer. It has no server of its own and does not collect information about you.</p>
 
@@ -33,6 +33,8 @@
   <ul>
     <li><strong>Your PIN is never stored.</strong> GhostLock keeps only a scrambled check value (PBKDF2 with a random salt) and an encryption key that your PIN protects.</li>
     <li><strong>Locked tab addresses</strong> are saved encrypted in Chrome's local storage, so only your PIN (or Touch ID) can open them. Each one is deleted when you unlock it or close its tab. Locks made in Incognito are kept in memory only and are deleted when Chrome closes.</li>
+    <li><strong>Address fingerprints.</strong> So that reopening a locked page (for example with Ctrl+Shift+T) brings up its lock, and so a Stealth tab can be found again after Chrome restarts, each lock also keeps a short fingerprint of the locked page's address and of the cover tab's address. A fingerprint is a keyed hash made with a random key that stays on your computer; the address can't be read back from it. It is deleted with the lock.</li>
+    <li><strong>Recovery code</strong>, if you create one: GhostLock keeps an encrypted copy of its key that only your recovery code can open. The code itself is shown to you once and is not stored.</li>
     <li><strong>Touch ID</strong>, if you turn it on, creates a passkey saved by your operating system or password manager (such as iCloud Keychain or Google Password Manager). Your fingerprint never leaves your device and GhostLock never sees it.</li>
     <li><strong>Your settings</strong> (lock style, cover and decoy sites, auto-lock and auto-close options, site lists) are saved in Chrome's local storage on this computer.</li>
     <li><strong>The last time each tab was used</strong> is kept in Chrome's session storage, only while Chrome is open. It contains internal tab numbers and times only.</li>
@@ -40,7 +42,7 @@
   </ul>
 
   <h2>GhostLock Pro purchases</h2>
-  <p>Pro is an optional subscription handled by <a href="https://extensionpay.com/">ExtensionPay</a>, with payments processed by <a href="https://stripe.com/privacy">Stripe</a>. When you subscribe or restore a purchase, ExtensionPay collects your email address and Stripe processes your payment details. GhostLock never sees or stores your card details. To check whether Pro is active, GhostLock asks ExtensionPay for your subscription status when you open the popup or settings, and a few times a day. The free trial runs on your device and needs no email.</p>
+  <p>Pro is an optional subscription handled by <a href="https://extensionpay.com/">ExtensionPay</a>, with payments processed by <a href="https://stripe.com/privacy">Stripe</a>. When you subscribe or restore a purchase, ExtensionPay collects your email address and Stripe processes your payment details. GhostLock never sees or stores your card details. To check whether Pro is active, GhostLock asks ExtensionPay for your subscription status when you open the popup or settings, a few times a day, and once a minute for up to 30 minutes after you open the payment page (so Pro turns on as soon as you've paid). The free trial runs on your device and needs no email.</p>
 
   <h2>Sharing and selling</h2>
   <p>We do not sell or share your data. The only third parties involved are ExtensionPay and Stripe, and only when you choose to subscribe.</p>
