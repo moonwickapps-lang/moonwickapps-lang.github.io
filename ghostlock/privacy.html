@@ -18,14 +18,16 @@
 <main>
   <p><a href="../">← Moonwick Software</a></p>
   <h1>GhostLock Privacy Policy</h1>
-  <p class="muted">Effective November 29, 2026 · Published by Moonwick Software</p>
+  <p class="muted">Effective December 22, 2026 · Published by Moonwick Software</p>
 
-  <p>GhostLock is a Chrome extension that locks browser tabs behind a PIN. Everything it does happens on your computer. It has no server of its own and does not collect information about you.</p>
+  <p>GhostLock is a Chrome extension that locks browser tabs, or the whole browser, behind a PIN and blocks sites you choose. Everything it does happens on your computer. It has no server of its own and does not collect information about you.</p>
 
   <h2>What GhostLock reads</h2>
   <ul>
     <li>When you lock a tab, GhostLock reads that tab's address (URL) so it can reopen the page when you unlock it. This is why Chrome shows the "Read your browsing history" permission.</li>
     <li>If you turn on <strong>Keep a tab's history when you unlock it</strong>, Chrome asks you to let GhostLock use your recently closed tabs. GhostLock uses that list only to reopen the tabs you locked, with their Back and Forward history. It doesn't read or keep anything else from it.</li>
+    <li>If you turn on <strong>Keep locked pages out of Chrome's History</strong>, Chrome asks you to let GhostLock change your browsing history. GhostLock uses this only to remove the pages you lock, at the moment you lock them. It doesn't read, copy or send your history.</li>
+    <li>If you block sites, GhostLock compares the address of each page you open with your own list, on your computer. The addresses are not saved or sent.</li>
     <li>GhostLock does not read page content, does not collect browsing history, and has no analytics or usage tracking.</li>
   </ul>
 
@@ -36,8 +38,9 @@
     <li><strong>Address fingerprints.</strong> So that reopening a locked page (for example with Ctrl+Shift+T) brings up its lock, and so a Stealth tab can be found again after Chrome restarts, each lock also keeps a short fingerprint of the locked page's address and of the cover tab's address. A fingerprint is a keyed hash made with a random key that stays on your computer; the address can't be read back from it. It is deleted with the lock.</li>
     <li><strong>Recovery code</strong>, if you create one: GhostLock keeps an encrypted copy of its key that only your recovery code can open. The code itself is shown to you once and is not stored.</li>
     <li><strong>Touch ID</strong>, if you turn it on, creates a passkey saved by your operating system or password manager (such as iCloud Keychain or Google Password Manager). Your fingerprint never leaves your device and GhostLock never sees it.</li>
-    <li><strong>Your settings</strong> (lock style, cover and decoy sites, auto-lock and auto-close options, site lists) are saved in Chrome's local storage on this computer.</li>
+    <li><strong>Your settings</strong> (lock style, cover and decoy sites, auto-lock and auto-close options, site lists, blocked sites) are saved in Chrome's local storage on this computer.</li>
     <li><strong>The last time each tab was used</strong> is kept in Chrome's session storage, only while Chrome is open. It contains internal tab numbers and times only.</li>
+    <li><strong>"While you were away" notes.</strong> If someone enters a wrong PIN or tries to reopen a locked page, GhostLock keeps what happened and when, so it can tell you. It doesn't keep the page's address, and the notes are deleted when you clear the alert with your PIN.</li>
     <li><strong>Your Pro status</strong> and trial start date are cached on your device.</li>
   </ul>
 
@@ -49,6 +52,7 @@
 
   <h2>Your choices</h2>
   <ul>
+    <li>After you uninstall GhostLock, Chrome opens a page on our website that asks why you left. Nothing about you or your use of GhostLock is sent with it, and answering is optional.</li>
     <li>Uninstalling GhostLock removes its settings and stored data from your browser. Unlock your tabs first: locked pages can't be recovered after uninstalling.</li>
     <li>You can delete GhostLock's Touch ID passkey from your password manager at any time.</li>
     <li>To ask about or delete purchase records, contact us at the address below.</li>
